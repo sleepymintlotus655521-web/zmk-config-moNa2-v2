@@ -16,6 +16,8 @@ manifest:
       url-base: https://github.com/zettaface
     - name: cormoran
       url-base: https://github.com/cormoran
+    - name: cormoran
+      url-base: https://github.com/cormoran
   projects:
     # ── ZMK 本体は cormoran さんの DYA Studio 対応 fork に切替 ──
     - name: zmk
