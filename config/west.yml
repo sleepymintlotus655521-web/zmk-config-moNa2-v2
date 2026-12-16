@@ -63,5 +63,13 @@ manifest:
       revision: v0.3+custom-studio-protocol
       import:
         file: app/west.yml
+      - name: zmk-feature-device-info
+      remote: cormoran
+      revision: main
+    - name: zmk
+      remote: cormoran
+      revision: main+custom-studio-protocol
+      import:
+        file: app/west.yml
   self:
     path: config
